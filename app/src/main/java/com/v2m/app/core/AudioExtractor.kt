@@ -10,7 +10,6 @@ import android.net.Uri
 import android.os.Build
 import com.naman14.androidlame.AndroidLame
 import com.naman14.androidlame.LameBuilder
-import com.naman14.androidlame.Mode
 import com.v2m.app.domain.AudioFormat
 import com.v2m.app.domain.ConversionSettings
 import com.v2m.app.domain.TrimRange
@@ -402,7 +401,7 @@ object AudioExtractor {
                 .setOutSampleRate(sampleRate)
                 .setOutChannels(channels)
                 .setOutBitrate(bitrateKbps)
-                .setMode(if (channels == 1) Mode.MONO else Mode.JSTEREO)
+                .setMode(if (channels == 1) LameBuilder.Mode.MONO else LameBuilder.Mode.JSTEREO)
                 .setQuality(2) // High quality with fast encoding speed
                 .build()
         }
