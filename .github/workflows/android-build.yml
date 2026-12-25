@@ -54,7 +54,18 @@ jobs:
           gradle-version: "8.10.2"
 
       - name: Run unit tests and build Debug APK
-        run: gradle :app:testDebugUnitTest :app:assembleDebug --stacktrace
+        run: |
+          set +e
+          gradle :app:testDebugUnitTest :app:assembleDebug --no-daemon > gradle.log 2>&1
+          STATUS=$?
+          cat gradle.log
+          if [ $STATUS -ne 0 ]; then
+            echo "=== ERROR SUMMARY ==="
+            grep -E "(^e: |^\* What went wrong:|FAILURE:|Caused by:|Execution failed|Could not |Unresolved|ERROR:|> )" gradle.log | head -n 25 | while IFS= read -r line; do
+              echo "::error::${line}"
+            done
+          fi
+          exit $STATUS
 
       - name: Upload Debug APK artifact
         uses: actions/upload-artifact@v4
