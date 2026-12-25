@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">V2M</string>
+
+    <!-- Actions -->
+    <string name="action_select_videos">Select videos</string>
+    <string name="action_add_videos">Add videos</string>
+    <string name="action_clear_all">Clear queue</string>
+    <string name="action_extract_single">Extract audio</string>
+    <string name="action_extract_batch">Extract audio (%1$d)</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_preview">Preview</string>
+    <string name="action_trim">Trim</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_play">Play</string>
+    <string name="action_share">Share</string>
+
+    <!-- Empty state -->
+    <string name="empty_title">Extract clean audio from video</string>
+    <string name="empty_subtitle">Pick one or more videos, or share them directly from your gallery. Convert to MP3, M4A, WAV, FLAC, or OGG.</string>
+    <string name="empty_privacy_badge">100% offline · Saved to Music/V2M · No ads</string>
+
+    <!-- Formats & Quality -->
+    <string name="quality_copy">Copy</string>
+    <string name="quality_wav_desc">16-bit PCM · Uncompressed</string>
+    <string name="quality_flac_desc">Lossless compression</string>
+
+    <!-- Statuses -->
+    <string name="status_queued">Waiting…</string>
+    <string name="status_extracting">Extracting…</string>
+    <string name="status_copying">Fast copy…</string>
+    <string name="status_done">Saved to Music/V2M</string>
+    <string name="status_done_copy">Saved · Instant copy</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="status_no_audio">No audio track found</string>
+
+    <!-- Trim & Rename -->
+    <string name="trim_title">Trim audio</string>
+    <string name="trim_start">Start</string>
+    <string name="trim_end">End</string>
+    <string name="rename_title">Output filename</string>
+
+    <!-- Settings & About -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_mono">Mono output</string>
+    <string name="settings_mono_desc">Mix stereo down to 1 channel for voice or podcasts</string>
+    <string name="settings_output_folder">Save location</string>
+    <string name="settings_about_privacy">Open source · Free · Offline · Zero ads or tracking</string>
+    <string name="settings_about_license">Licensed under GPL-3.0 · MP3 encoding via libmp3lame (LGPL)</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Audio extraction</string>
+    <string name="notif_channel_desc">Shows progress while extracting audio from videos</string>
+    <string name="notif_converting_single">Extracting audio…</string>
+    <string name="notif_converting_batch">Extracting %1$d of %2$d</string>
+    <string name="notif_preparing">Preparing…</string>
+
+    <!-- Errors -->
+    <string name="error_storage_permission">Storage permission is required on Android 8–9 to save audio</string>
+    <string name="error_no_player">No audio player app found</string>
+</resources>

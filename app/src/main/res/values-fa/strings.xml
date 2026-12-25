@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">V2M</string>
+
+    <!-- Actions -->
+    <string name="action_select_videos">انتخاب ویدیو</string>
+    <string name="action_add_videos">افزودن ویدیو</string>
+    <string name="action_clear_all">پاک کردن لیست</string>
+    <string name="action_extract_single">استخراج صدا</string>
+    <string name="action_extract_batch">استخراج صدا (%1$d)</string>
+    <string name="action_cancel">لغو</string>
+    <string name="action_apply">تأیید</string>
+    <string name="action_reset">بازنشانی</string>
+    <string name="action_preview">پخش نمونه</string>
+    <string name="action_trim">برش</string>
+    <string name="action_remove">حذف</string>
+    <string name="action_rename">تغییر نام</string>
+    <string name="action_play">پخش</string>
+    <string name="action_share">اشتراک‌گذاری</string>
+
+    <!-- Empty state -->
+    <string name="empty_title">استخراج سریع و تمیز صدای ویدیو</string>
+    <string name="empty_subtitle">یک یا چند ویدیو انتخاب کنید یا مستقیم از گالری و تلگرام به اپ بفرستید. خروجی در فرمت‌های MP3، M4A، WAV، FLAC و OGG.</string>
+    <string name="empty_privacy_badge">کاملاً آفلاین · ذخیره در Music/V2M · بدون تبلیغ</string>
+
+    <!-- Formats & Quality -->
+    <string name="quality_copy">کپی سریع</string>
+    <string name="quality_wav_desc">PCM 16 بیتی · بدون فشرده‌سازی</string>
+    <string name="quality_flac_desc">فشرده‌سازی بدون افت کیفیت</string>
+
+    <!-- Statuses -->
+    <string name="status_queued">در صف…</string>
+    <string name="status_extracting">در حال استخراج…</string>
+    <string name="status_copying">کپی مستقیم…</string>
+    <string name="status_done">در Music/V2M ذخیره شد</string>
+    <string name="status_done_copy">ذخیره شد · کپی فوری</string>
+    <string name="status_cancelled">لغو شد</string>
+    <string name="status_no_audio">صدایی در این ویدیو پیدا نشد</string>
+
+    <!-- Trim & Rename -->
+    <string name="trim_title">برش صدا</string>
+    <string name="trim_start">شروع</string>
+    <string name="trim_end">پایان</string>
+    <string name="rename_title">نام فایل خروجی</string>
+
+    <!-- Settings & About -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_theme">پوسته</string>
+    <string name="theme_system">سیستم</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تاریک</string>
+    <string name="settings_mono">خروجی مونو</string>
+    <string name="settings_mono_desc">تبدیل استریو به تک‌کاناله برای پادکست و ویس</string>
+    <string name="settings_output_folder">مسیر ذخیره</string>
+    <string name="settings_about_privacy">متن‌باز · رایگان · آفلاین · بدون تبلیغ و ردیابی</string>
+    <string name="settings_about_license">تحت مجوز GPL-3.0 · انکودر MP3 با libmp3lame (LGPL)</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">استخراج صدا</string>
+    <string name="notif_channel_desc">نمایش پیشرفت هنگام استخراج صدا از ویدیوها</string>
+    <string name="notif_converting_single">در حال استخراج صدا…</string>
+    <string name="notif_converting_batch">در حال استخراج %1$d از %2$d</string>
+    <string name="notif_preparing">در حال آماده‌سازی…</string>
+
+    <!-- Errors -->
+    <string name="error_storage_permission">برای ذخیره فایل در اندروید ۸ و ۹ مجوز حافظه لازم است</string>
+    <string name="error_no_player">برنامه‌ای برای پخش صدا پیدا نشد</string>
+</resources>

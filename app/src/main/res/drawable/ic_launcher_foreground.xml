@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Minimal waveform placeholder icon; swap this file (or mipmap-*) when custom pfp is ready -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#4DD0BE"
+        android:pathData="M31,47a3,3 0 0,1 6,0v14a3,3 0 0,1 -6,0z" />
+    <path
+        android:fillColor="#4DD0BE"
+        android:pathData="M41,37a3,3 0 0,1 6,0v34a3,3 0 0,1 -6,0z" />
+    <path
+        android:fillColor="#CFF3EC"
+        android:pathData="M51,29a3,3 0 0,1 6,0v50a3,3 0 0,1 -6,0z" />
+    <path
+        android:fillColor="#4DD0BE"
+        android:pathData="M61,40a3,3 0 0,1 6,0v28a3,3 0 0,1 -6,0z" />
+    <path
+        android:fillColor="#4DD0BE"
+        android:pathData="M71,49a3,3 0 0,1 6,0v10a3,3 0 0,1 -6,0z" />
+</vector>
