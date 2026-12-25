@@ -61,7 +61,7 @@ jobs:
           cat gradle.log
           if [ $STATUS -ne 0 ]; then
             echo "=== ERROR SUMMARY ==="
-            grep -E "(^e: |^\* What went wrong:|FAILURE:|Caused by:|Execution failed|Could not |Unresolved|ERROR:|> )" gradle.log | head -n 25 | while IFS= read -r line; do
+            awk '/^\* What went wrong:/{flag=1;c=0} flag && NF{print;c++} c>=8{flag=0}' gradle.log | while IFS= read -r line; do
               echo "::error::${line}"
             done
           fi
